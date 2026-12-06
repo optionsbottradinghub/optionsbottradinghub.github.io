@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot Trading Hub · Automated SPY &amp; QQQ options alerts on Discord</title>
+<meta name="description" content="A rules-based bot posts SPY and QQQ 0DTE options alerts live in Discord, with a setup chart and timestamped updates. Every alert stays up, wins and losses.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./"><img src="logo.png" alt="">Bot Trading Hub</a>
+  <nav aria-label="Sections">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">SPY · QQQ · 0DTE options</p>
+      <h1>A trading bot that posts every alert live. <em>Including the losers.</em></h1>
+      <p class="lede">Our bot watches SPY and QQQ all session and posts a call or put alert in Discord the moment its setup triggers. You get the contract, the entry, a setup chart and timestamped updates as the trade moves. Nothing gets edited later and nothing gets deleted.</p>
+      <div class="cta">
+        <a class="btn btn-buy" href="mailto:stockmarketbothub@gmail.com?subject=Premium%20membership">Get Premium · $49/mo</a>
+        <a class="btn btn-free" href="https://discord.gg/FjYD77T9EH">Join the free Discord</a>
+        <small>Cancel anytime. Education and information only, not financial advice.</small>
+      </div>
+    </div>
+
+    <figure class="feed" aria-label="Two real alerts from December 4, 2026">
+      <div class="msg">
+        <img src="logo.png" alt="">
+        <div>
+          <div class="who">Alert Bot<span class="tag">APP</span><time>Dec 4 · 9:58 AM</time></div>
+          <div class="card">
+            <b>📊 Alert Bot · SPY 730P 12-04 · entry $1.07 · A</b><br>
+            <span class="up">+20%  ✅ 09:59</span><br>
+            <span class="up">+40%  ✅ 10:00</span><br>
+            <span class="up">+100% ✅ 10:05</span><br>
+            🔝 peak +185% · 10:09 · ➡️ onto next trade
+          </div>
+        </div>
+      </div>
+      <div class="msg">
+        <img src="logo.png" alt="">
+        <div>
+          <div class="who">Alert Bot<span class="tag">APP</span><time>Dec 4 · 10:00 AM</time></div>
+          <div class="card">
+            <b>📊 Alert Bot · SPY 728P 12-04 · entry $1.10 · A+</b><br>
+            <span class="dn">🔴 stopped −20% · 10:02</span>
+          </div>
+        </div>
+      </div>
+      <figcaption>Two real alerts from the same morning. One ran, one stopped out two minutes in. Both are still up in the channel. A peak is the best price the contract touched, not what anyone banked.</figcaption>
+    </figure>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>What the bot does</h2>
+      <p class="sub">One rules-based setup, run the same way every day. No one picks trades on a whim, and no one posts winners after the fact.</p>
+      <div class="facts">
+        <div class="fact">
+          <div class="k">Markets</div>
+          <div class="v">SPY &amp; QQQ</div>
+          <p>Same-day-expiry (0DTE) options, calls and puts, during regular market hours.</p>
+        </div>
+        <div class="fact">
+          <div class="k">Frequency</div>
+          <div class="v">About 1–2 a day</div>
+          <p>Some days have none. That's the bot being picky, not broken.</p>
+        </div>
+        <div class="fact">
+          <div class="k">Speed</div>
+          <div class="v">Minutes, not hours</div>
+          <p>Alerts post the second the setup triggers. Updates post live: each +20% step, the peak, or the stop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pricing</h2>
+      <p class="sub">Start free and watch how the server runs. Upgrade when you want the alerts themselves.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>How the bot works and how to read an alert</li>
+            <li>Recaps of past alerts</li>
+            <li>General chat with the community</li>
+          </ul>
+          <a class="btn btn-free" href="https://discord.gg/FjYD77T9EH">Join the free Discord</a>
+        </div>
+        <div class="plan premium">
+          <h3>Premium</h3>
+          <div class="price">$49<span> / month</span></div>
+          <ul>
+            <li>Live #alerts: every A+ and A alert the moment it posts</li>
+            <li>Setup chart on every alert, redrawn every 5 minutes while it's open</li>
+            <li>Optional ping role so your phone buzzes on each alert</li>
+            <li>Lotto alerts, clearly labelled, for those who want them</li>
+            <li>Premium trade-talk and wins &amp; losses channels</li>
+          </ul>
+          <a class="btn btn-buy" href="mailto:stockmarketbothub@gmail.com?subject=Premium%20membership">Get Premium · $49/mo</a>
+        </div>
+      </div>
+      <p class="fine">Billed monthly through Stripe. Cancel anytime; you keep access until the end of the period you paid for. See the <a href="refunds.html">refund &amp; cancellation policy</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How to get access</h2>
+      <ol class="steps">
+        <li><b>Join the Discord</b> with the free invite, so the bot can find you.</li>
+        <li><b>Subscribe through Stripe.</b> At checkout, type your Discord username exactly as it shows in your profile.</li>
+        <li><b>Premium unlocks within about a minute.</b> The bot gives your account the Premium role automatically.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Is this financial advice?</summary>
+          <p>No. Alerts are generated automatically by a rules-based system and are not personalized to anyone. Bot Trading Hub is for education and information only. You decide what, if anything, to trade, and how much.</p>
+        </details>
+        <details>
+          <summary>Do you show win rates or returns?</summary>
+          <p>No. We post the alerts and track how each contract moved: the timestamped +20% steps, the peak and the stops. How much anyone makes depends on when they enter, how they size and when they sell, so we don't advertise returns.</p>
+        </details>
+        <details>
+          <summary>What are A+ and A?</summary>
+          <p>The bot's setup grades. A+ is its highest-quality version of the setup and A is the second tier. Both post in #alerts. Lotto alerts are a separate, much riskier type and are always labelled as lottos.</p>
+        </details>
+        <details>
+          <summary>How risky are 0DTE options?</summary>
+          <p>Very. Same-day options can lose most or all of their value within minutes, and they expire worthless if they finish out of the money. Only trade money you can afford to lose.</p>
+        </details>
+        <details>
+          <summary>I paid but I don't have Premium.</summary>
+          <p>Make sure you've joined the Discord and that the username you typed at checkout matches your Discord username. If it still hasn't unlocked after a few minutes, email <a href="mailto:stockmarketbothub@gmail.com">stockmarketbothub@gmail.com</a> and we'll sort it out by hand.</p>
+        </details>
+        <details>
+          <summary>How do I cancel?</summary>
+          <p>Use the "manage subscription" link in your Stripe receipt email, or email <a href="mailto:stockmarketbothub@gmail.com">stockmarketbothub@gmail.com</a>. You keep Premium until the end of the period you already paid for.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="terms.html">Terms of service</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="refunds.html">Refunds &amp; cancellation</a>
+      <a href="mailto:stockmarketbothub@gmail.com">stockmarketbothub@gmail.com</a>
+    </div>
+    <p>Bot Trading Hub is for education and information only. Nothing here is financial advice or a recommendation to buy or sell any security. Options, especially 0DTE options, are high risk and can expire worthless. Past performance does not guarantee future results.</p>
+    <p>© 2026 Bot Trading Hub. Not affiliated with Discord or Stripe.</p>
+  </div>
+</footer>
+
+</body>
+</html>
